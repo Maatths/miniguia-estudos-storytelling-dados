@@ -254,7 +254,7 @@ Use estes prompts no NotebookLM (ou em outra IA) sempre que quiser revisar o tem
 
 ## 🛠️ Como este material foi construído
 
-1. Fontes abertas foram selecionadas e carregadas no [NotebookLM](https://notebooklm.google/);
+1. Fontes abertas foram selecionadas e carregadas no [NotebookLM]([https://notebooklm.google/](https://notebooklm.google.com/notebook/fdbc5899-0fb0-4ca2-9bce-691c86097cf3/preview));
 2. Perguntas estratégicas foram testadas e refinadas iterativamente (ver seção de Engenharia de Prompts);
 3. As respostas foram cruzadas com as fontes originais para checar precisão;
 4. O conteúdo validado foi consolidado neste miniguia de estudo.
